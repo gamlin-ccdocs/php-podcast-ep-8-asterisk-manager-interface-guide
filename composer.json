@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/podcast-ep-8-asterisk-manager-interface-guide",
+    "description": "Podcast Ep. 8: Asterisk Manager Interface (AMI): The Complete Developer Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "podcast",
+        "asterisk",
+        "manager",
+        "interface",
+        "guide"
+    ],
+    "homepage": "https://vicistack.com/blog/podcast-ep-8-asterisk-manager-interface-guide/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\PodcastEp8AsteriskManagerInterfaceGuide\\": "src/"
+        }
+    }
+}
